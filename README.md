@@ -39,4 +39,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1704-determine-if-string-halves-are-alike](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/1704-determine-if-string-halves-are-alike) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+## Stack
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0094-binary-tree-inorder-traversal) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0094-binary-tree-inorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
