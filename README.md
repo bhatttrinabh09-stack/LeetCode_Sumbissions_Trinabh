@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0268-missing-number) |
+| [0414-third-maximum-number](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0704-binary-search) |
 | [1470-shuffle-the-array](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/1470-shuffle-the-array) |
@@ -80,4 +81,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0268-missing-number) |
+| [0414-third-maximum-number](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0414-third-maximum-number) |
 <!---LeetCode Topics End-->
