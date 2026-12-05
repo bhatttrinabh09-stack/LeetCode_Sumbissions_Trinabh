@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0412-fizz-buzz) |
 | [0680-valid-palindrome-ii](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0680-valid-palindrome-ii) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/1704-determine-if-string-halves-are-alike) |
+| [3798-largest-even-number](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/3798-largest-even-number) |
 | [3884-first-matching-character-from-both-ends](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
