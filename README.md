@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0412-fizz-buzz) |
+| [2427-number-of-common-factors](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/2427-number-of-common-factors) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -84,4 +85,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0414-third-maximum-number) |
+## Enumeration
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/2427-number-of-common-factors) |
+## Number Theory
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/2427-number-of-common-factors) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/2427-number-of-common-factors) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
