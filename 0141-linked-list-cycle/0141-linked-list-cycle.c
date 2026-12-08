@@ -6,6 +6,9 @@
  * };
  */
 bool hasCycle(struct ListNode *head) {
+    if(head == NULL || head -> next == NULL){
+        return false;
+    }
     struct ListNode* slow = head;
     struct ListNode* fast = head;
 
