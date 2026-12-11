@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0141-linked-list-cycle) |
+| [0283-move-zeroes](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0283-move-zeroes) |
 | [0680-valid-palindrome-ii](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0680-valid-palindrome-ii) |
 | [3884-first-matching-character-from-both-ends](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0704-binary-search) |
