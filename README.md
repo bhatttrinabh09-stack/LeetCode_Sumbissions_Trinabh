@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0412-fizz-buzz) |
+| [1137-n-th-tribonacci-number](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/1137-n-th-tribonacci-number) |
 | [2427-number-of-common-factors](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/2427-number-of-common-factors) |
 ## Bit Manipulation
 |  |
@@ -137,8 +138,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0070-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0070-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/1137-n-th-tribonacci-number) |
 <!---LeetCode Topics End-->
