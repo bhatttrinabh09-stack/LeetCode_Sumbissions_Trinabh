@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0268-missing-number](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0414-third-maximum-number) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0101-symmetric-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0144-binary-tree-preorder-traversal) |
 ## Depth-First Search
 |  |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0101-symmetric-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0144-binary-tree-preorder-traversal) |
 ## Hash Table
 |  |
@@ -147,4 +150,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0070-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/1137-n-th-tribonacci-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhatttrinabh09-stack/LeetCode_Sumbissions_Trinabh/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 <!---LeetCode Topics End-->
